@@ -26,5 +26,5 @@ A stylish and functional **men's fashion e-commerce website** built using **PHP*
 
 ---
 
-## 🧑‍💻 Project Structure
+
 
